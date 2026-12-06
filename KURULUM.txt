@@ -1,0 +1,54 @@
+HARCAMALARIM: iPhone'a kurulum
+================================
+
+Bu klasördeki dosyalar, internetsiz çalışan ve kayıtları yalnızca iPhone'unda
+tutan bir uygulamadır. Ana ekrana eklemek için dosyaların bir kez "https" ile
+başlayan bir adreste durması gerekir. Bunu ücretsiz yapmanın en kolay yolu
+GitHub Pages; tamamı iPhone'dan yapılabilir.
+
+Önce: Bu zip dosyasını Dosyalar uygulamasına kaydet ve üstüne dokun.
+"harcamalarim" adlı bir klasöre açılır.
+
+
+A) GitHub Pages ile (yalnızca iPhone, yaklaşık 5 dakika)
+--------------------------------------------------------
+1. Safari'de github.com adresine gir, hesap aç ya da giriş yap.
+2. Sağ üstteki "+" → "New repository".
+   Repository name: harcama   ·   "Public" seçili kalsın   ·   "Create repository".
+3. Açılan sayfada "uploading an existing file" bağlantısına dokun.
+   "choose your files" → Dosyalar → harcamalarim klasörü → Seç →
+   şu 6 dosyanın hepsini işaretle ve Aç:
+     index.html, sw.js, manifest.webmanifest,
+     icon-180.png, icon-192.png, icon-512.png
+   Sonra en alttaki "Commit changes" düğmesine dokun.
+4. Depo sayfasında "Settings" → soldaki menüde "Pages".
+   "Branch" altında "main" ve "/ (root)" seç → "Save".
+   1-2 dakika bekle.
+5. Safari'de şu adresi aç (KULLANICIADIN yerine GitHub kullanıcı adını yaz):
+     https://KULLANICIADIN.github.io/harcama/
+6. Alttaki Paylaş düğmesi → "Ana Ekrana Ekle" → "Ekle".
+
+Artık ana ekrandaki "Harcamalarım" simgesinden açabilirsin. İlk açılıştan
+sonra internet olmadan da çalışır.
+
+
+B) Bilgisayarın varsa (1 dakika)
+--------------------------------
+1. Bilgisayarda app.netlify.com/drop sayfasını aç, "harcamalarim"
+   klasörünü sayfaya sürükle.
+2. Netlify'ın verdiği adresi iPhone'da Safari ile aç.
+3. Paylaş → "Ana Ekrana Ekle".
+
+
+Bilmen gerekenler
+-----------------
+- Harcamaların hiçbir sunucuya gitmez; yalnızca telefonunda saklanır.
+  GitHub ya da Netlify sadece uygulama dosyalarını barındırır, kayıtlarını
+  göremez.
+- Uygulamayı ana ekrandaki simgeden aç. Safari sekmesinde kullanırsan iOS,
+  uzun süre açılmayan sitelerin verisini silebilir.
+- Ayda bir: Ayarlar (sağ üstteki simge) → Yedek al → Dosya. Telefon
+  değiştirirsen yeni telefonda Yedekten yükle ile geri alırsın.
+- Ana ekrandaki uygulamayı silersen kayıtları da silinir; önce yedek al.
+- Uygulamayı güncellemek için yeni index.html dosyasını aynı yere yükle;
+  değişiklik bir sonraki açılışta gelir.
